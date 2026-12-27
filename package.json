@@ -1,0 +1,8 @@
+{
+  "name": "yt-extreme-downloader",
+  "version": "1.0.0",
+  "description": "Batch downloader for directly downloadable, authorized media files",
+  "main": "main.js",
+  "scripts": { "start": "electron ." },
+  "devDependencies": { "electron": "^36.2.0" }
+}
