@@ -21,7 +21,7 @@
     <section class="panel">
       <div class="panel-head"><div><h2>Add download links</h2><p>Paste one direct media-file URL per line. Duplicates are removed automatically.</p></div><span class="tag">BATCH MODE</span></div>
       <textarea id="urls" placeholder="https://your-site.com/video.mp4&#10;https://your-site.com/audio.mp3"></textarea>
-      <div class="toolbar"><span id="linkCount">0 links detected</span><div><button class="btn ghost" id="clearBtn">Clear</button><button class="btn primary" id="addBtn">＋ Add to queue</button></div></div>
+      <div class="toolbar"><span id="linkCount">0 unique links detected</span><div><label for="parallel">Parallel downloads</label><select id="parallel"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>8</option></select><button class="btn ghost" id="clearBtn">Clear</button><button class="btn primary" id="addBtn">＋ Add to queue</button></div></div>
     </section>
     <section class="panel">
       <div class="panel-head"><div><h2>Download queue</h2><p id="folderText">Save location: loading…</p></div><div class="toolbar-actions"><button class="btn ghost" id="folderBtn">Change folder</button><button class="btn ghost" id="openBtn">Open folder ↗</button></div></div>
