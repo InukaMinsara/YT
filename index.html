@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YT Extreme Downloader</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div class="brand"><div class="logo">Y</div><div><b>YT EXTREME</b><small>DOWNLOAD STUDIO</small></div></div>
+    <div class="side-label">WORKSPACE</div><div class="nav active">▦ &nbsp; Downloader</div><div class="nav">◷ &nbsp; Queue & History</div>
+    <div class="side-bottom"><div class="status-dot"></div><span>LOCAL ENGINE READY</span></div>
+  </aside>
+  <main>
+    <header><div><div class="eyebrow">MEDIA TRANSFER CENTER</div><h1>Downloader <span>Studio</span></h1><p>Batch-download direct media files you own or are authorized to download.</p></div><div class="header-pill"><i></i> ENGINE ONLINE</div></header>
+    <section class="stats">
+      <div class="stat"><small>QUEUE ITEMS</small><strong id="queueCount">0</strong><span>Ready to process</span></div>
+      <div class="stat"><small>COMPLETED</small><strong id="doneCount">0</strong><span>Saved successfully</span></div>
+      <div class="stat"><small>ACTIVE</small><strong id="activeCount">0</strong><span>Current transfers</span></div>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><div><h2>Add download links</h2><p>Paste one direct media-file URL per line. Duplicates are removed automatically.</p></div><span class="tag">BATCH MODE</span></div>
+      <textarea id="urls" placeholder="https://your-site.com/video.mp4&#10;https://your-site.com/audio.mp3"></textarea>
+      <div class="toolbar"><span id="linkCount">0 links detected</span><div><button class="btn ghost" id="clearBtn">Clear</button><button class="btn primary" id="addBtn">＋ Add to queue</button></div></div>
+    </section>
+    <section class="panel">
+      <div class="panel-head"><div><h2>Download queue</h2><p id="folderText">Save location: loading…</p></div><div class="toolbar-actions"><button class="btn ghost" id="folderBtn">Change folder</button><button class="btn ghost" id="openBtn">Open folder ↗</button></div></div>
+      <div class="queue-head"><span>FILE / SOURCE</span><span>STATUS</span><span>PROGRESS</span><span>ACTION</span></div>
+      <div id="queue" class="queue-empty"><div class="empty-icon">⇩</div><b>Your queue is empty</b><span>Add direct MP4, WebM, MP3 or other media-file URLs above.</span></div>
+      <div class="queue-footer"><span id="summary">Waiting for links</span><button class="btn primary" id="startBtn">▶ Start queue</button></div>
+    </section>
+    <footer>YT EXTREME DOWNLOADER <span>•</span> PRIVATE DESKTOP TOOL <span>•</span> USE AUTHORIZED MEDIA ONLY</footer>
+  </main>
+</div>
+<div id="toast" class="toast"></div>
+<script src="renderer.js"></script>
+</body></html>
